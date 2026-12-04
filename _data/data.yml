@@ -9,7 +9,7 @@ sidebar:
 
   # Profile information
   name: Italo Carnevale
-  tagline: IT Enterprise Architect / Advisor
+  tagline: Enterprise Architect
   avatar: italo-carnevale.jpg #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
@@ -32,8 +32,8 @@ sidebar:
   mastodon:
   hackerrank:
   leetcode:
-  pdf: /assets/files/CV-Italo-Carnevale-europass-IT.pdf
-  pdf_en: /assets/files/CV-Italo-Carnevale-europass-EN.pdf
+  pdf: /assets/files/CV-Italo-Carnevale-executive-neutro-IT.pdf
+  pdf_en: /assets/files/CV-Italo-Carnevale-executive-neutro-EN.pdf
 
   languages:
     title: Lingue
@@ -51,25 +51,21 @@ sidebar:
     - item: Tecnologia e side project personali
     - item: Montagna (trekking, sci alpino, sci nordico) - ex agonista di sci nordico, con esperienza di supporto tecnico e organizzazione gare
     - item: Mare
-    - item: Restauro di una Vespa d'epoca (anni '60)
-    - item: Vita all'aperto in campagna, cura dell'orto
+    - item: 'Fai-da-te: lavori in casa, in campagna e nell''orto'
+    - item: Vita all'aperto in campagna
 
 career-profile:
   title: Profilo
   summary: |
-    Enterprise Architect con oltre 15 anni di esperienza, principalmente nei settori Banking e Insurance.
-    Ho partecipato a iniziative di supporto all'evoluzione architetturale e alla governance IT attraverso
-    la mappatura applicativa, la definizione di reference e target architecture e l'introduzione di processi
-    orientati alla qualità e alla mitigazione dei rischi tecnologici.
+    Enterprise Architect con oltre 15 anni di esperienza nei settori bancario e assicurativo.
+    Definisco modelli di governo dell'architettura, in alcuni casi adottati come policy aziendali
+    ufficiali, e guido trasformazioni che sono insieme tecnologiche e organizzative.
 
-    Ho competenze consolidate su architetture a microservizi, integrazione enterprise, CI/CD e osservabilità/
-    monitoraggio end-to-end. Ho messo in produzione un sistema antifrode basato su Machine Learning,
-    introducendo e industrializzando la metodologia MLOps, e ho partecipato a iniziative di introduzione
-    dell'IA Generativa nel ciclo di vita del software e in altri ambiti aziendali, sempre con un taglio di
-    industrializzazione e definizione di architetture di riferimento.
+    Applico all'intelligenza artificiale un approccio duale, AI per l'EA ed EA per l'AI, e ho portato
+    in produzione una piattaforma ML antifrode in ambito bancario.
 
-    Coordino gruppi di lavoro tecnico multi-progetto, da singolo consulente fino a circa 15 persone, e
-    partecipo a tavoli di governance strategica interna della mia azienda.
+    Lavoro abitualmente con CTO e Head of Architecture, gestisco il budget annuale di un cliente
+    strategico e ho avviato circa 10 iniziative, di cui almeno 3 con nuovi clienti.
 
 education:
   title: Formazione
@@ -93,28 +89,28 @@ experiences:
     time: 2015 - Attuale
     company: Imola Informatica S.p.A., Imola (BO)
     details: |
-      Revisione e definizione dei processi di Enterprise Architecture, secondo un approccio Architecture as
-      Code, e della mappa applicativa dell'intero sistema informativo (CMDB, tipicamente centinaia di
-      applicazioni negli istituti bancari seguiti). Business Capability Mapping. Supporto ai processi di IT
-      Governance e IT Risk. Supporto alla definizione dell'architettura target a microservizi. Messa in
-      produzione di un sistema antifrode basato su Machine Learning, con introduzione e industrializzazione
-      della metodologia MLOps. Progettazione e revisione di architetture per applicazioni Machine Learning e
-      Intelligenza Artificiale, incluse iniziative di introduzione dell'AI in azienda su più ambiti. Assessment
-      architetturali; coordinamento di gruppi di lavoro multi-progetto presso clienti (da singolo consulente a
-      ~15 persone). Supporto ai processi interni aziendali (HR, controllo di gestione, fatturazione e
-      consuntivazione) e partecipazione a tavoli di governance strategica interna.
+      Definisco modelli di governo dell'architettura in più aziende, principalmente gruppi bancari e
+      assicurativi: modello operativo dell'ufficio architetture, processi di design review, principi e
+      standard, metamodello della mappa applicativa, approccio Architecture as Code. In alcuni casi i
+      modelli sono diventati policy e procedure aziendali ufficiali. Framework di riferimento (TOGAF,
+      COBIT 2019, ITIL) usati come base e adattati al contesto. Conformità DORA: funzioni critiche e
+      dipendenze ICT, rischio delle terze parti, soluzioni di resilienza.
 
-      Clienti principali: Banca Mediolanum (dal 2013), IOR - Istituto per le Opere di Religione
-      (2012-14), Edenred Italia (dal 2020), UnipolSai Assicurazioni (dal 2019), Banca Generali (dal
-      2023), Banca Popolare di Sondrio (dal 2012), Credit Agricole Group Solutions (dal 2019), Banco
-      BPM, Creval, BPER Banca.
+      Percorsi di decoupling tecnologico (da batch/offline a event-driven e real-time) e organizzativo
+      (insourcing delle competenze, ruoli e responsabilità). Linee guida per la progettazione di
+      applicazioni cloud. Approccio duale AI per l'EA ed EA per l'AI: piattaforma ML antifrode resa
+      production-ready, in produzione dal 2025; architettura di un'iniziativa GenAI per ridurre
+      l'obsolescenza tecnologica.
 
-      Tecnologie: Java/J2EE, Spring 4.x, SpringBoot, Swagger/OpenAPI, Oracle WebLogic, Oracle SOA
-      Suite, Oracle Service Bus, Oracle Database, IBM MQ, Splunk, Elasticsearch, Docker/Kubernetes,
-      Terraform, Ansible.
-        - Sistema antifrode basato su Machine Learning, con industrializzazione della metodologia MLOps
-        - Coordinamento di gruppi di lavoro multi-progetto (da singolo consulente a ~15 persone)
-        - Partecipazione a tavoli di governance strategica interna
+      Interlocutore di CTO e Head of Architecture; gruppi di lavoro fino a circa 15 persone; budget
+      annuale di un cliente strategico; partecipazione a tavoli dedicati a strategia, controllo e
+      governance aziendale. Clienti: una decina di banche e assicurazioni italiane.
+
+      Tecnologie: Java (Spring Boot, Java EE), Docker/Kubernetes, CI/CD, Terraform, Ansible, Python,
+      Apache Airflow, Splunk, Elasticsearch/OpenSearch, Kibana, Grafana.
+        - Modelli di governo dell'architettura adottati come policy aziendali ufficiali
+        - Piattaforma ML antifrode production-ready, in produzione dal 2025
+        - Circa 10 iniziative avviate su propria proposta, di cui almeno 3 con nuovi clienti
   - role: Enterprise Architect
     time: 2014 - 2015
     company: Imola Informatica S.p.A., Imola (BO)
@@ -125,7 +121,7 @@ experiences:
       SonarQube per la validazione delle linee guida. Supporto alla predisposizione dell'infrastruttura
       di Continuous Integration; definizione Linee Guida Architetturali e Manuale di Sviluppo.
 
-      Tecnologie: Java/J2EE, Spring 3.x, Oracle WebLogic, Oracle SOA Suite, Oracle Service Bus, Oracle
+      Tecnologie: Java, Spring 3.x, Oracle WebLogic, Oracle SOA Suite, Oracle Service Bus, Oracle
       Database, IBM MQ, Splunk.
   - role: Architetto IT
     time: 2013 - 2014
@@ -135,7 +131,7 @@ experiences:
       reference implementation. Supporto alla definizione e all'implementazione del processo di
       rendicontazione dei movimenti e allineamento del saldo in modalità "near real-time".
 
-      Tecnologie: Java/J2EE, Oracle WebLogic, Oracle SOA Suite, Oracle Database, IBM MQ.
+      Tecnologie: Java, Oracle WebLogic, Oracle SOA Suite, Oracle Database, IBM MQ.
   - role: Architetto IT
     time: 2012 - 2013
     company: Imola Informatica S.p.A., Imola (BO)
@@ -143,7 +139,7 @@ experiences:
       Progettazione e realizzazione di applicazioni in ambito bancario. Definizione toolchain per la
       gestione del ciclo di vita del software. Automatizzazione infrastruttura.
 
-      Tecnologie: Java/J2EE, Groovy, Apache Servicemix, Apache Tomcat, Oracle WebLogic, Oracle SOA
+      Tecnologie: Java, Groovy, Apache Servicemix, Apache Tomcat, Oracle WebLogic, Oracle SOA
       Suite, Oracle Database.
   - role: Architetto / Sviluppatore
     time: 2011 - 2012
@@ -153,32 +149,32 @@ experiences:
       Semantiche per la descrizione del sistema informativo. Definizione linee guida di sviluppo
       BPEL/BPM su Oracle SOA Suite.
 
-      Tecnologie: Java/J2EE, PHP, Apache ActiveMQ, Mediawiki, SPARQL, Semantic Web.
+      Tecnologie: Java, PHP, Apache ActiveMQ, Mediawiki, SPARQL, Semantic Web.
   - role: Architetto / Sviluppatore
     time: 2010 - 2011
     company: Gruppo Euris S.p.A., Trieste (TS)
     details: |
-      Sviluppo e manutenzione di applicazioni Java/J2EE in ambito assicurativo. Assistenza alla
+      Sviluppo e manutenzione di applicazioni Java in ambito assicurativo. Assistenza alla
       produzione; integrazioni e modifiche all'interfaccia utente degli applicativi di preventivazione.
       Integrazione di flussi dati; realizzazione di stored procedure PL/SQL su database Oracle.
 
-      Tecnologie: Java/J2EE, Oracle Database, PL/SQL, Vitria Workflow Engine.
+      Tecnologie: Java, Oracle Database, PL/SQL, Vitria Workflow Engine.
   - role: Architetto / Sviluppatore
     time: 2007 - 2010
     company: eNia s.r.l, Isernia (IS)
     details: |
-      Progettazione e realizzazione di applicazioni Java/J2EE in ambito finanziario. Realizzazione di
+      Progettazione e realizzazione di applicazioni Java in ambito finanziario. Realizzazione di
       interfacce grafiche web based. Progettazione e realizzazione di piattaforme di integrazione e
       schedulazione.
 
-      Tecnologie: Java/J2EE, Apache Tomcat, framework e middleware proprietari.
+      Tecnologie: Java, Apache Tomcat, framework e middleware proprietari.
   - role: Sviluppatore (Stage/Tirocinio)
     time: 2007
     company: IG Technology S.p.A., Roma
     details: |
       Realizzazione di un applicativo software web based per la gestione dei servizi interni.
 
-      Tecnologie: Java/J2EE, JBoss, MySQL, Hibernate, Versant Object Database.
+      Tecnologie: Java, JBoss, MySQL, Hibernate, Versant Object Database.
 
 publications:
   title: Pubblicazioni
@@ -194,13 +190,13 @@ skills:
   # NOTA: le percentuali qui sotto sono una stima indicativa basata su anzianità/centralità
   # nel ruolo, non un dato misurato - correggile secondo la tua auto-valutazione reale.
   toolset:
-  - name: Enterprise Architecture (TOGAF, ITIL, Cobit, ArchiMate, CMDB, Architecture as Code, Business Capability Mapping...)
+  - name: Governo dell'architettura e framework (TOGAF, COBIT 2019, ITIL, ArchiMate, Architecture as Code, Business Capability Mapping...)
     level: 95%
 
-  - name: Software Development & DevOps (Microservizi, CI/CD, Docker/Kubernetes...)
+  - name: Trasformazione, DevOps e cloud governance (event-driven, microservizi, Docker/Kubernetes, Terraform...)
     level: 85%
 
-  - name: AI / ML (MLOps, Generative AI, industrializzazione)
+  - name: AI / ML (MLOps, Generative AI, AI per l'EA ed EA per l'AI)
     level: 75%
 
 footer: >
