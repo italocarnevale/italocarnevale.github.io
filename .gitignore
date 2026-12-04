@@ -3,3 +3,7 @@ _site/
 .sass-cache/
 .jekyll-metadata
 .jekyll-cache
+
+# Not committed: GitHub Pages builds with its own pinned github-pages version,
+# and a committed lock pinned to an older one makes its dependency check fail.
+Gemfile.lock
